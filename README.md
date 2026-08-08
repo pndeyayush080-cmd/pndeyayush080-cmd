@@ -1,16 +1,48 @@
-## Hi there 👋
+# Hi, I'm Ayush Pandey 👋
 
-<!--
-**pndeyayush080-cmd/pndeyayush080-cmd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 📊 Aspiring Data Analyst
 
-Here are some ideas to get you started:
+I enjoy transforming raw data into meaningful insights using dashboards, analytics, and data visualization.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Skills
+
+- 📊 Power BI
+- 🗄️ SQL
+- 🐍 Python
+- 📈 Excel
+- 📉 DAX
+- 📋 Data Cleaning
+- 📊 Data Visualization
+
+---
+
+## 📂 Featured Project
+
+### 📊 Social Media Usage Analytics Dashboard
+
+A complete Power BI dashboard analyzing:
+
+- Mental Health
+- Academic Performance
+- Social Media Addiction
+- Relationship Status
+- Interactive Story
+- Drill-through Reports
+
+🔗 Portfolio Repository:
+https://github.com/pndeyayush080-cmd/Data-Analytics-Portfolio
+
+---
+
+## 📫 Connect with Me
+
+📧 Email: pndeyayush080@gmail.com
+
+💼 LinkedIn:
+https://www.linkedin.com/in/ayush-pandey-01b462302/
+
+---
+
+⭐ Thanks for visiting my GitHub Profile!
